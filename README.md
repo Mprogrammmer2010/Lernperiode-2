@@ -57,10 +57,10 @@ Anfangen mit Projekt, Projekt ist Taschenrechner:
 - [x] Sich für den besten geeigneten Programm für Voci Trainer entscheiden.
 
 ## Hausaufgaben 
-- [ ] Für Voci Trainer Datei Extrahation programmieren und herausfinden wie das geht das lernen.
-- [ ] Französische Voci Liste einfügen nämlich die wir haben in unseren Fach.
+- [x] Für Voci Trainer Datei Extrahation programmieren und herausfinden wie das geht das lernen.
+- [x] Französische Voci Liste einfügen nämlich die wir haben in unseren Fach.
       
-## 27.11.2026 Hausaufgaben 
+## 27.11.2026  
 - [ ] Noch mögliche Erweiterungen programmieren.
 - [ ] Alles Dokumetieren IPERKA.
 - [ ] Mein Programm vergleichen mit unsere Gruppen-Arbeit die auch ein Voci Trainer war.
