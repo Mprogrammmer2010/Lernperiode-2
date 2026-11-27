@@ -61,7 +61,10 @@ Anfangen mit Projekt, Projekt ist Taschenrechner:
 - [x] Französische Voci Liste einfügen nämlich die wir haben in unseren Fach.
       
 ## 27.11.2026  
-- [ ] Noch mögliche Erweiterungen programmieren.
-- [ ] Alles Dokumetieren IPERKA.
+- [x] Noch mögliche Erweiterungen programmieren.
+- [x] Alles Dokumetieren IPERKA.
+- [ ] Fehlern und unnötige Zeilen korrigieren Programm möglichst kürzen.
+## Hausaufgaben
 - [ ] Mein Programm vergleichen mit unsere Gruppen-Arbeit die auch ein Voci Trainer war.
+- [ ] Eine Erweiterung programmieren damit dieser Programm die Wörtet die man falsch hat öfters vorkommen lässt um zu üben.
       
