@@ -1,0 +1,139 @@
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Windows.Forms;
+
+namespace VociTrainer
+{
+    public partial class Form1 : Form
+    {
+        Dictionary<string, string> vokabeln = new Dictionary<string, string>();
+
+        Random random = new Random();
+
+        string aktuelleVokabel;
+
+        int punkte = 0;
+
+        public Form1()
+        {
+            InitializeComponent();
+
+            Text = "Französisch Voci Trainer";
+            Width = 600;
+            Height = 450;
+
+            Label titel = new Label();
+            titel.Text = "🇫🇷 Französisch Voci Trainer";
+            titel.Font = new System.Drawing.Font("Arial", 20);
+            titel.SetBounds(100, 20, 400, 40);
+            Controls.Add(titel);
+
+            TextBox franzoesisch = new TextBox();
+            franzoesisch.SetBounds(50, 100, 200, 30);
+            Controls.Add(franzoesisch);
+
+            TextBox deutsch = new TextBox();
+            deutsch.SetBounds(300, 100, 200, 30);
+            Controls.Add(deutsch);
+
+            Button hinzufuegen = new Button();
+            hinzufuegen.Text = "Vokabel hinzufügen";
+            hinzufuegen.SetBounds(180, 145, 200, 35);
+            Controls.Add(hinzufuegen);
+
+            Label frage = new Label();
+            frage.Text = "Hier erscheint deine Vokabel";
+            frage.Font = new System.Drawing.Font("Arial", 16);
+            frage.SetBounds(100, 220, 400, 30);
+            Controls.Add(frage);
+
+            TextBox antwort = new TextBox();
+            antwort.SetBounds(150, 270, 300, 30);
+            Controls.Add(antwort);
+
+            Button pruefen = new Button();
+            pruefen.Text = "Antwort überprüfen";
+            pruefen.SetBounds(180, 315, 200, 35);
+            Controls.Add(pruefen);
+
+            Button naechste = new Button();
+            naechste.Text = "Nächste Vokabel";
+            naechste.SetBounds(180, 360, 200, 35);
+            Controls.Add(naechste);
+
+            Label ergebnis = new Label();
+            ergebnis.SetBounds(150, 400, 300, 30);
+            Controls.Add(ergebnis);
+
+            Label punktestand = new Label();
+            punktestand.Text = "Punkte: 0";
+            punktestand.SetBounds(450, 20, 120, 30);
+            Controls.Add(punktestand);
+
+            hinzufuegen.Click += (sender, e) =>
+            {
+                string fr = franzoesisch.Text.Trim();
+                string de = deutsch.Text.Trim();
+
+                if (fr != "" && de != "")
+                {
+                    vokabeln[fr] = de;
+
+                    MessageBox.Show("Vokabel hinzugefügt!");
+
+                    franzoesisch.Clear();
+                    deutsch.Clear();
+                }
+                else
+                {
+                    MessageBox.Show("Bitte beide Felder ausfüllen!");
+                }
+            };
+
+            naechste.Click += (sender, e) =>
+            {
+                if (vokabeln.Count == 0)
+                {
+                    MessageBox.Show("Füge zuerst Vokabeln hinzu!");
+                    return;
+                }
+
+                aktuelleVokabel = vokabeln.Keys
+                    .ElementAt(random.Next(vokabeln.Count));
+
+                frage.Text = aktuelleVokabel;
+
+                antwort.Clear();
+                ergebnis.Text = "";
+            };
+
+            pruefen.Click += (sender, e) =>
+            {
+                if (aktuelleVokabel == null)
+                {
+                    MessageBox.Show("Wähle zuerst eine Vokabel!");
+                    return;
+                }
+
+                string richtigeAntwort = vokabeln[aktuelleVokabel];
+
+                if (antwort.Text.Trim().Equals(
+                    richtigeAntwort,
+                    StringComparison.OrdinalIgnoreCase))
+                {
+                    ergebnis.Text = "Richtig! Sehr gut!";
+                    ergebnis.ForeColor = System.Drawing.Color.Green;
+
+                    punkte++;
+                    punktestand.Text = "Punkte: " + punkte;
+                }
+                else
+                {
+                    ergebnis.Text = "Falsch! Richtig: " + richtigeAntwort;
+                    ergebnis.ForeColor = System.Drawing.Color.Red;
+                }
+            };
+        }
+    }
+}
