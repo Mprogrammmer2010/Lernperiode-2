@@ -63,8 +63,8 @@ Anfangen mit Projekt, Projekt ist Taschenrechner:
 ## 27.11.2026  
 - [x] Noch mögliche Erweiterungen programmieren.
 - [x] Alles Dokumetieren IPERKA.
-- [ ] Fehlern und unnötige Zeilen korrigieren Programm möglichst kürzen.
+- [x] Fehlern und unnötige Zeilen korrigieren Programm möglichst kürzen.
 ## Hausaufgaben
-- [ ] Mein Programm vergleichen mit unsere Gruppen-Arbeit die auch ein Voci Trainer war.
-- [ ] Eine Erweiterung programmieren damit dieser Programm die Wörtet die man falsch hat öfters vorkommen lässt um zu üben.
+- [x] Mein Programm vergleichen mit unsere Gruppen-Arbeit die auch ein Voci Trainer war.
+- [x] Eine Erweiterung programmieren damit dieser Programm die Wörtet die man falsch hat öfters vorkommen lässt um zu üben.
       
