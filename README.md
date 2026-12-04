@@ -67,4 +67,11 @@ Anfangen mit Projekt, Projekt ist Taschenrechner:
 ## Hausaufgaben
 - [x] Mein Programm vergleichen mit unsere Gruppen-Arbeit die auch ein Voci Trainer war.
 - [x] Eine Erweiterung programmieren damit dieser Programm die Wörtet die man falsch hat öfters vorkommen lässt um zu üben.
-      
+
+  ## 04.11.2026  
+- [x] Advent von Herrn Colic bearbeiten Rätsel lösen
+- [x] Advent von Herrn Colic bearbeiten Rätsel lösen.
+- [x] Lernen wie man Dateien Voci Datei erstellt.
+
+## Hausaufgaben
+- [ ] Schwierigkeitsprogramm herausfinden wie mans programmiert und es auch umsetzen 
